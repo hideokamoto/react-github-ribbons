@@ -5,12 +5,7 @@ import {
 } from 'react';
 
 export type GitHubRibbonColor =
-  | 'red'
-  | 'green'
-  | 'black'
-  | 'orange'
-  | 'grey'
-  | 'white';
+  'red' | 'green' | 'black' | 'orange' | 'grey' | 'white';
 export type GitHubRibbonPosition = 'left' | 'right';
 export type GitHubRibbonProps = Omit<
   AnchorHTMLAttributes<HTMLAnchorElement>,
